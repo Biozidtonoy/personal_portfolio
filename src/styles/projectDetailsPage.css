@@ -1,633 +1,189 @@
 /* =========================================================
    PROJECT DETAILS PAGE
-   All classes are prefixed with "pd-" so this page
-   does NOT conflict with homepage/project-list CSS.
    ========================================================= */
 
-
-/* =========================================================
-   PAGE
-   ========================================================= */
-
-.pd-page {
+.pd-page,
+.pd-not-found {
   width: 100%;
-  padding: 70px 0 100px;
-  background: #ffffff;
+  padding: 76px 0 110px;
 }
 
-
-/* =========================================================
-   CONTAINER
-   ========================================================= */
-
 .pd-container {
-  width: min(1100px, calc(100% - 48px));
+  width: min(980px, calc(100% - 40px));
   margin: 0 auto;
 }
 
-
-/* =========================================================
-   LABEL
-   ========================================================= */
-
 .pd-label {
   display: block;
-
-  margin-bottom: 18px;
-
-  color: #777777;
-
+  margin-bottom: 14px;
+  color: var(--accent-cyan);
+  font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 600;
-
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
 }
 
-
-/* =========================================================
-   BACK LINK
-   ========================================================= */
-
-.pd-back-link {
+.pd-back-link,
+.pd-back-button {
   display: inline-flex;
   align-items: center;
-
   gap: 8px;
-
-  margin-bottom: 65px;
-
-  color: #555555;
-
+  margin-bottom: 42px;
+  color: var(--text-secondary);
   font-size: 14px;
   font-weight: 500;
-
-  text-decoration: none;
-
-  transition:
-    color 0.2s ease,
-    transform 0.2s ease;
+  transition: color var(--transition-fast), transform var(--transition-fast);
 }
 
-.pd-back-link:hover {
-  color: #111111;
-
-  transform: translateX(-4px);
+.pd-back-link:hover,
+.pd-back-button:hover {
+  color: var(--accent-cyan);
+  transform: translateX(-3px);
 }
-
-
-/* =========================================================
-   HEADER
-   ========================================================= */
 
 .pd-header {
-  max-width: 950px;
-
-  padding-bottom: 55px;
-
-  border-bottom: 1px solid #e3e3e3;
+  padding-bottom: 44px;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
-
-/* =========================================================
-   TITLE
-   ========================================================= */
-
-.pd-title {
-  margin: 0 0 24px;
-
-  color: #171717;
-
-  font-family: "Space Grotesk", sans-serif;
-
-  font-size: clamp(48px, 7vw, 82px);
-
-  font-weight: 600;
-
-  line-height: 1.02;
-
-  letter-spacing: -0.055em;
-}
-
-
-/* =========================================================
-   DESCRIPTION
-   ========================================================= */
-
-.pd-description {
-  max-width: 850px;
-
-  margin: 0;
-
-  color: #68717b;
-
-  font-size: 19px;
-
-  line-height: 1.7;
-}
-
-
-/* =========================================================
-   DETAIL SECTION
-   ========================================================= */
-
-.pd-section {
-  max-width: 950px;
-
-  padding: 42px 0;
-
-  border-bottom: 1px solid #e3e3e3;
-}
-
-
-/* =========================================================
-   TECHNOLOGIES
-   ========================================================= */
-
-.pd-technologies {
+.pd-meta-row {
   display: flex;
-
-  flex-wrap: wrap;
-
-  gap: 10px;
-
-  margin-top: 22px;
-}
-
-.pd-technology {
-  display: inline-flex;
-
   align-items: center;
-  justify-content: center;
-
-  padding: 9px 14px;
-
-  border-radius: 6px;
-
-  background: #171717;
-
-  color: #ffffff;
-
-  font-size: 14px;
-
-  font-weight: 500;
-
-  line-height: 1.2;
-
-  transition:
-    transform 0.2s ease,
-    background 0.2s ease;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
-.pd-technology:hover {
-  background: #303030;
-
-  transform: translateY(-2px);
-}
-
-
-/* =========================================================
-   HIGHLIGHTS
-   ========================================================= */
-
-.pd-highlights {
-  max-width: 850px;
-
-  margin: 22px 0 0;
-
-  padding: 0;
-
-  list-style: none;
-}
-
-.pd-highlights li {
-  position: relative;
-
-  margin-bottom: 17px;
-
-  padding-left: 24px;
-
-  color: #555555;
-
-  font-size: 17px;
-
-  line-height: 1.65;
-}
-
-.pd-highlights li:last-child {
+.pd-meta-row .pd-label {
   margin-bottom: 0;
 }
 
-.pd-highlights li::before {
-  content: "—";
-
-  position: absolute;
-
-  left: 0;
-  top: 0;
-
-  color: #171717;
-
+.pd-title {
+  margin: 0 0 20px;
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: clamp(36px, 5.5vw, 60px);
   font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.04em;
 }
 
-
-/* =========================================================
-   PROJECT LINKS SECTION
-   ========================================================= */
-
-.pd-links-section {
-  max-width: 950px;
-
-  padding-top: 42px;
-}
-
-
-/* =========================================================
-   LINKS CONTAINER
-   ========================================================= */
-
-.pd-links {
-  display: flex;
-
-  gap: 14px;
-
-  margin-top: 22px;
-}
-
-
-/* =========================================================
-   INDIVIDUAL LINK
-   ========================================================= */
-
-.pd-link {
-  display: flex;
-
-  align-items: center;
-
-  min-width: 230px;
-
-  padding: 16px 18px;
-
-  border: 1px solid #d9d9d9;
-
-  border-radius: 8px;
-
-  background: #ffffff;
-
-  color: #171717;
-
-  text-decoration: none;
-
-  transition:
-    background 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
-}
-
-
-/* =========================================================
-   LINK ICON
-   ========================================================= */
-
-.pd-link-icon {
-  display: flex;
-
-  align-items: center;
-  justify-content: center;
-
-  width: 38px;
-  height: 38px;
-
-  margin-right: 13px;
-
-  border-radius: 6px;
-
-  background: #f1f1f1;
-
-  color: #171717;
-
-  flex-shrink: 0;
-
-  transition:
-    background 0.2s ease,
-    color 0.2s ease;
-}
-
-
-/* =========================================================
-   LINK TEXT
-   ========================================================= */
-
-.pd-link-content {
-  display: flex;
-
-  flex-direction: column;
-
-  gap: 3px;
-
-  flex: 1;
-}
-
-.pd-link-content strong {
-  color: inherit;
-
-  font-size: 15px;
-
-  font-weight: 600;
-
-  line-height: 1.2;
-}
-
-.pd-link-content small {
-  color: #777777;
-
-  font-size: 12px;
-
-  font-weight: 400;
-
-  line-height: 1.2;
-
-  transition: color 0.2s ease;
-}
-
-
-/* =========================================================
-   LINK ARROW
-   ========================================================= */
-
-.pd-link-arrow {
-  margin-left: 14px;
-
-  flex-shrink: 0;
-
-  transition:
-    transform 0.2s ease;
-}
-
-
-/* =========================================================
-   LINK HOVER
-   ========================================================= */
-
-.pd-link:hover {
-  background: #171717;
-
-  border-color: #171717;
-
-  color: #ffffff;
-
-  transform: translateY(-2px);
-}
-
-.pd-link:hover .pd-link-icon {
-  background: #ffffff;
-
-  color: #171717;
-}
-
-.pd-link:hover .pd-link-content small {
-  color: #cccccc;
-}
-
-.pd-link:hover .pd-link-arrow {
-  transform: translate(3px, -3px);
-}
-
-
-/* =========================================================
-   NOT FOUND PAGE
-   ========================================================= */
-
-.pd-not-found {
-  width: 100%;
-
-  padding: 120px 0;
-}
-
-.pd-not-found .pd-container {
-  max-width: 1100px;
-}
-
-.pd-not-found h1 {
-  margin: 0 0 18px;
-
-  color: #171717;
-
-  font-family: "Space Grotesk", sans-serif;
-
-  font-size: clamp(42px, 6vw, 70px);
-
-  line-height: 1.05;
-
-  letter-spacing: -0.05em;
-}
-
-.pd-not-found p {
-  margin: 0 0 30px;
-
-  color: #68717b;
-
+.pd-description {
+  max-width: 820px;
+  margin: 0;
+  color: var(--text-secondary);
   font-size: 18px;
+  line-height: 1.75;
+}
 
+.pd-scope-note {
+  margin-top: 24px;
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(59, 130, 246, 0.35);
+  background: var(--accent-blue-soft);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--callout-note-text);
+}
+
+.pd-scope-note p {
+  margin: 0;
+  font-size: 14.5px;
   line-height: 1.6;
 }
 
+.pd-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
 
-/* =========================================================
-   NOT FOUND BACK BUTTON
-   ========================================================= */
+.pd-section {
+  padding: 36px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
 
-.pd-back-button {
-  display: inline-flex;
+.pd-section:last-child {
+  border-bottom: 0;
+}
 
+.pd-body-text {
+  margin: 0;
+  max-width: 800px;
+  color: var(--text-secondary);
+  font-size: 16.5px;
+  line-height: 1.75;
+}
+
+.pd-list {
+  margin: 0;
+  padding-left: 20px;
+  max-width: 820px;
+  color: var(--text-secondary);
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+.pd-list li + li {
+  margin-top: 10px;
+}
+
+.pd-terminal {
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+  background: var(--code-bg);
+  overflow: hidden;
+}
+
+.pd-terminal-header {
+  display: flex;
   align-items: center;
-
   gap: 8px;
-
-  padding: 12px 17px;
-
-  border: 1px solid #171717;
-
-  border-radius: 7px;
-
-  color: #171717;
-
-  font-size: 14px;
-
-  font-weight: 600;
-
-  text-decoration: none;
-
-  transition:
-    background 0.2s ease,
-    color 0.2s ease,
-    transform 0.2s ease;
+  padding: 10px 16px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--code-header-bg);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--code-header-text);
 }
 
-.pd-back-button:hover {
-  background: #171717;
-
-  color: #ffffff;
-
-  transform: translateY(-2px);
+.pd-terminal pre {
+  margin: 0;
+  padding: 18px 20px;
+  overflow-x: auto;
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: var(--code-text);
 }
 
-
-/* =========================================================
-   TABLET
-   ========================================================= */
-
-@media (max-width: 900px) {
-
-  .pd-page {
-    padding: 55px 0 80px;
-  }
-
-  .pd-container {
-    width: min(100% - 40px, 850px);
-  }
-
-  .pd-back-link {
-    margin-bottom: 50px;
-  }
-
-  .pd-header {
-    padding-bottom: 45px;
-  }
-
-  .pd-section {
-    padding: 38px 0;
-  }
-
-  .pd-links-section {
-    padding-top: 38px;
-  }
-
+.pd-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
 }
 
-
-/* =========================================================
-   MOBILE
-   ========================================================= */
+.pd-technologies span {
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-glass-card);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
 
 @media (max-width: 768px) {
-
-  .pd-page {
-    padding: 40px 0 65px;
+  .pd-page,
+  .pd-not-found {
+    padding: 56px 0 80px;
   }
 
   .pd-container {
-    width: calc(100% - 32px);
+    width: min(100% - 28px, 680px);
   }
-
-  .pd-back-link {
-    margin-bottom: 40px;
-
-    font-size: 14px;
-  }
-
-  .pd-title {
-    font-size: clamp(40px, 12vw, 58px);
-
-    line-height: 1.05;
-  }
-
-  .pd-description {
-    font-size: 17px;
-
-    line-height: 1.65;
-  }
-
-  .pd-header {
-    padding-bottom: 38px;
-  }
-
-  .pd-section {
-    padding: 32px 0;
-  }
-
-  .pd-label {
-    margin-bottom: 16px;
-
-    font-size: 11px;
-  }
-
-  .pd-technologies {
-    gap: 8px;
-
-    margin-top: 18px;
-  }
-
-  .pd-technology {
-    padding: 8px 12px;
-
-    font-size: 13px;
-  }
-
-  .pd-highlights {
-    margin-top: 18px;
-  }
-
-  .pd-highlights li {
-    padding-left: 21px;
-
-    font-size: 16px;
-  }
-
-  /* Links */
-
-  .pd-links-section {
-    padding-top: 32px;
-  }
-
-  .pd-links {
-    flex-direction: column;
-
-    gap: 10px;
-
-    margin-top: 18px;
-  }
-
-  .pd-link {
-    width: 100%;
-
-    min-width: 0;
-
-    padding: 15px;
-  }
-
-}
-
-
-/* =========================================================
-   SMALL MOBILE
-   ========================================================= */
-
-@media (max-width: 480px) {
-
-  .pd-container {
-    width: calc(100% - 28px);
-  }
-
-  .pd-title {
-    font-size: 40px;
-  }
-
-  .pd-description {
-    font-size: 16px;
-  }
-
-  .pd-link {
-    padding: 14px;
-  }
-
-  .pd-link-icon {
-    width: 36px;
-    height: 36px;
-
-    margin-right: 11px;
-  }
-
 }

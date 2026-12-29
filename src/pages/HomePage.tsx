@@ -1,22 +1,35 @@
+import { useEffect } from "react";
 import HeroSection from "../components/sections/HeroSection";
 import AboutSection from "../components/sections/AboutSection";
+import ExperienceSection from "../components/sections/ExperienceSection";
 import SkillsSection from "../components/sections/SkillsSection";
-import EducationSection from "../components/sections/EducationSection";
 import ProjectsSection from "../components/sections/ProjectsSection";
-import ApproachSection from "../components/sections/ApproachSection";
-import ResumeSection from "../components/sections/ResumeSection";
+import JournalPreviewSection from "../components/sections/JournalPreviewSection";
+import CertificationsSection from "../components/sections/CertificationsSection";
+import EducationSection from "../components/sections/EducationSection";
 import ContactSection from "../components/sections/ContactSection";
+import { applyPageSeo } from "../utils/seo";
 
 export default function HomePage() {
+  useEffect(() => {
+    applyPageSeo({
+      title: "Biozid Bhuiyan Tonoy | Cybersecurity Engineer",
+      description:
+        "Cybersecurity Engineer focused on SOC operations, SIEM monitoring, endpoint protection, threat analysis, and security investigations.",
+      path: "/",
+      type: "website",
+    });
+  }, []);
   return (
     <>
       <HeroSection />
       <AboutSection />
-      <SkillsSection />
+      <ExperienceSection />
       <EducationSection />
+      <SkillsSection />
       <ProjectsSection />
-      <ApproachSection />
-      <ResumeSection />
+      <JournalPreviewSection />
+      <CertificationsSection />
       <ContactSection />
     </>
   );

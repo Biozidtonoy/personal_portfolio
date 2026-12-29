@@ -2,59 +2,56 @@ import { motion } from "framer-motion";
 import SectionHeading from "../ui/SectionHeading";
 
 const paragraphs = [
-  `I am a Software Engineer focused on building practical, reliable, and maintainable software. I enjoy working across the frontend and backend, turning requirements into clean, functional solutions that solve real problems.`,
+  `I am a Cybersecurity Engineer focused on SOC operations, SIEM monitoring, endpoint protection, and threat analysis. My work centers on understanding how systems behave under normal conditions so anomalous activity can be detected, investigated, and contained early.`,
 
-  `My experience includes building full-stack applications with modern web technologies, designing REST APIs, working with databases, implementing authentication, and deploying applications. Through projects like EasyTrip and QuickNote, I have developed a strong interest in software architecture, clean code, and building products from idea to implementation.`,
+  `Through hands-on work with Wazuh SIEM, CrowdStrike EDR monitoring, and Windows Event Log analysis, I have built practical experience in log collection, alert review, and security incident investigation. My background in computer science and systems engineering helps me trace issues across endpoints, networks, and applications.`,
 
-  `I am currently looking for internship and entry-level Software Engineering opportunities where I can contribute to real-world projects, work with experienced engineers, and continue developing my technical and problem-solving skills. I value continuous learning, good engineering practices, and building software that creates meaningful value.`,
+  `I am continuously deepening my skills in threat hunting, MITRE ATT&CK adversary mapping, Linux administration, and Windows Server / Active Directory security—documenting my lab builds and investigations to grow as a defender and contribute effectively to security operations teams.`,
 ];
 
 export default function AboutSection() {
   return (
     <section id="about" className="section">
       <div className="container">
-
         <SectionHeading
           eyebrow="ABOUT"
-          title="Building software with purpose."
-          description="An engineer focused on learning, building, and solving real-world problems."
+          title="Defending systems through visibility and analysis."
+          description="Practical SOC operations, structured log investigation, and continuous security learning."
         />
 
         <div className="about-grid">
-
-          {/* Left Side */}
           <motion.div
             className="about-large"
-            initial={{ opacity: 0, x: -40 }}
+            initial={{ opacity: 0, x: -24 }}
             whileInView={{ opacity: 1, x: 0 }}
-            viewport={{ once: true, amount: 0.3 }}
-            transition={{ duration: 0.7, ease: "easeOut" }}
+            viewport={{ once: true, amount: 0.25 }}
+            transition={{ duration: 0.55, ease: "easeOut" }}
           >
-            <h3>Software Engineer</h3>
+            <span className="about-number">PRIMARY FOCUS</span>
+            <h3>Cybersecurity Engineer</h3>
+            <p className="about-role-tags">
+              SOC Operations · SIEM Monitoring · Endpoint Security · Threat Analysis
+            </p>
           </motion.div>
 
-          {/* Right Side */}
           <div className="about-text">
-
             {paragraphs.map((paragraph, index) => (
               <motion.p
                 key={index}
-                initial={{ opacity: 0, y: 30 }}
+                initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.3 }}
+                viewport={{ once: true, amount: 0.25 }}
                 transition={{
-                  duration: 0.7,
-                  delay: index * 0.25,
+                  duration: 0.5,
+                  delay: index * 0.12,
                   ease: "easeOut",
                 }}
               >
                 {paragraph}
               </motion.p>
             ))}
-
           </div>
         </div>
-
       </div>
     </section>
   );

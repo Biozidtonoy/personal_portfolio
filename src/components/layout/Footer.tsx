@@ -4,7 +4,7 @@ export default function Footer() {
       <div className="container footer-inner">
         <div>
           <strong>Biozid Bhuiyan Tonoy</strong>
-          <p>Software Engineer</p>
+          <p>Cybersecurity Engineer · SOC Operations &amp; Threat Analysis</p>
         </div>
 
         <p>© {new Date().getFullYear()} Biozid Bhuiyan Tonoy</p>

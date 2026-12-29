@@ -22,7 +22,7 @@
 
   margin-bottom: 18px;
 
-  color: #777;
+  color: var(--accent-cyan);
 
   font-size: 12px;
   font-weight: 600;
@@ -33,7 +33,7 @@
 .projects-page .section-heading h1 {
   margin: 0 0 20px;
 
-  color: #171717;
+  color: var(--text-primary);
 
   font-family: "Space Grotesk", sans-serif;
 
@@ -50,7 +50,7 @@
 
   margin: 0;
 
-  color: #68717b;
+  color: var(--text-secondary);
 
   font-size: 18px;
   line-height: 1.7;
@@ -60,6 +60,51 @@
 /* =========================================
    PROJECT LIST
    ========================================= */
+
+.project-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 40px;
+}
+
+.filter-tab {
+  padding: 9px 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-glass-card);
+  color: var(--text-secondary);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    color var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.filter-tab:hover {
+  border-color: var(--border-default);
+  color: var(--text-primary);
+}
+
+.filter-tab-active {
+  border-color: var(--border-accent);
+  background: var(--accent-cyan-soft);
+  color: var(--accent-cyan);
+}
+
+.project-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.project-card-meta .project-label {
+  margin-bottom: 0;
+}
 
 .projects-grid {
   display: flex;
@@ -82,11 +127,11 @@
 
   padding: 55px 0;
 
-  border-top: 1px solid #e2e2e2;
+  border-top: 1px solid var(--border-subtle);
 }
 
 .project-card:last-child {
-  border-bottom: 1px solid #e2e2e2;
+  border-bottom: 1px solid var(--border-subtle);
 }
 
 
@@ -97,7 +142,7 @@
 .project-card-number {
   padding-top: 4px;
 
-  color: #999;
+  color: var(--accent-cyan);
 
   font-size: 15px;
   font-weight: 500;
@@ -124,7 +169,7 @@
 
   margin-bottom: 18px;
 
-  color: #777;
+  color: var(--accent-cyan);
 
   font-size: 12px;
   font-weight: 600;
@@ -142,7 +187,7 @@
 .project-card-content h2 {
   margin: 0 0 20px;
 
-  color: #171717;
+  color: var(--text-primary);
 
   font-family: "Space Grotesk", sans-serif;
 
@@ -165,7 +210,7 @@
 
   margin: 0 0 28px;
 
-  color: #68717b;
+  color: var(--text-secondary);
 
   font-size: 18px;
   line-height: 1.65;
@@ -198,9 +243,11 @@
 
   border-radius: 6px;
 
-  background: #171717;
+  background: var(--bg-elevated);
 
-  color: #fff;
+  border: 1px solid var(--border-subtle);
+
+  color: var(--text-primary);
 
   font-size: 13px;
   font-weight: 500;
@@ -226,7 +273,7 @@
 
   padding-top: 25px;
 
-  border-top: 1px solid #e5e5e5;
+  border-top: 1px solid var(--border-subtle);
 }
 
 
@@ -241,7 +288,7 @@
 
   gap: 7px;
 
-  color: #171717;
+  color: var(--text-primary);
 
   font-size: 15px;
 
@@ -268,7 +315,7 @@
 /* Hover */
 
 .project-actions a:hover {
-  color: #555;
+  color: var(--accent-cyan);
 
   transform: translateX(3px);
 }

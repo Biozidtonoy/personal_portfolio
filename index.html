@@ -12,7 +12,7 @@
 
     <meta
       name="description"
-      content="Biozid Bhuiyan Tonoy — Software Engineer portfolio showcasing projects, technical skills, education, and software engineering experience."
+      content="Biozid Bhuiyan Tonoy — Cybersecurity Engineer focused on SOC operations, SIEM monitoring, endpoint protection, threat analysis, and security investigations."
     />
 
     <meta
@@ -34,12 +34,12 @@
     <!-- Open Graph -->
     <meta
       property="og:title"
-      content="Biozid Bhuiyan Tonoy | Software Engineer"
+      content="Biozid Bhuiyan Tonoy | Cybersecurity Engineer"
     />
 
     <meta
       property="og:description"
-      content="Portfolio of Biozid Bhuiyan Tonoy, a Software Engineer building practical and scalable software."
+      content="Cybersecurity Engineer portfolio showcasing SOC operations, SIEM labs, threat analysis, and technical security articles."
     />
 
     <meta
@@ -53,8 +53,30 @@
     />
 
     <title>
-      Biozid Bhuiyan Tonoy | Software Engineer
+      Biozid Bhuiyan Tonoy | Cybersecurity Engineer
     </title>
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("portfolio-theme");
+          var mode =
+            saved === "dark" || saved === "light" || saved === "system"
+              ? saved
+              : "dark";
+          var resolved =
+            mode === "system"
+              ? window.matchMedia("(prefers-color-scheme: light)").matches
+                ? "light"
+                : "dark"
+              : mode;
+          document.documentElement.setAttribute("data-theme", resolved);
+          document.documentElement.style.colorScheme = resolved;
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      })();
+    </script>
   </head>
 
   <body>

@@ -1,63 +1,42 @@
-import {
-  ArrowRight,
-  Download,
-} from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
+import { Link } from "react-router";
 
 export default function ResumeSection() {
   return (
-    <section
-      className="section resume-section"
-      id="resume"
-    >
+    <section className="section resume-section" id="resume">
       <div className="container">
-
         <div className="resume-card">
-
           <div className="resume-card-content">
-
-            <span className="section-eyebrow">
-              RESUME
-            </span>
+            <span className="section-eyebrow">RESUME</span>
 
             <h2>
-              Want to know more
+              Review my technical background
               <br />
-              about my experience?
+              and security experience.
             </h2>
 
             <p>
-              Explore my resume to see my education,
-              technical skills, projects, and professional
-              experience.
+              View my resume online or download the PDF for a concise summary of
+              my cybersecurity labs, technical skills, education, and projects.
             </p>
 
             <div className="resume-card-actions">
-
-              <a
-                href="/resume"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="button button-primary"
-              >
+              <Link to="/resume" className="button button-primary">
                 View Resume
-                <ArrowRight size={17} />
-              </a>
+                <ArrowRight size={17} aria-hidden="true" />
+              </Link>
 
               <a
                 href="/resume.pdf"
                 download="Biozid-Bhuiyan-Tonoy-Resume.pdf"
                 className="button button-secondary"
               >
-                <Download size={17} />
+                <Download size={17} aria-hidden="true" />
                 Download Resume
               </a>
-
             </div>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );

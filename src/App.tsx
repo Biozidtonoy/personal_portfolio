@@ -1,8 +1,13 @@
 import { createBrowserRouter, RouterProvider } from "react-router";
+import { ThemeProvider } from "./context/ThemeContext";
 import routes from "./routes/routes";
 
 const router = createBrowserRouter(routes);
 
 export default function App() {
-  return <RouterProvider router={router} />;
+  return (
+    <ThemeProvider>
+      <RouterProvider router={router} />
+    </ThemeProvider>
+  );
 }

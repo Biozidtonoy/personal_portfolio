@@ -6,10 +6,11 @@ import HomePage from "../pages/HomePage";
 import ProjectsPage from "../pages/ProjectsPage";
 import EasyTripPage from "../pages/EasyTripPage";
 import QuickNotePage from "../pages/QuickNotePage";
-// import ProjectDetailsPage from "../pages/ProjectDetailPage";
-import ResumePage from "../pages/ResumePage";
+import ProjectDetailPage from "../pages/ProjectDetailPage";
 import ContactPage from "../pages/ContactPage";
 import PokemonMemoryPage from "../pages/PokemonMemoryPage";
+import JournalPage from "../pages/JournalPage";
+import JournalArticlePage from "../pages/JournalArticlePage";
 
 const routes: RouteObject[] = [
   {
@@ -43,9 +44,20 @@ const routes: RouteObject[] = [
         element: <PokemonMemoryPage />,
       },
 
+      // Dynamic case study route (MiniSOC, Wazuh, Windows Event Log Lab, etc.)
       {
-        path: "/resume",
-        element: <ResumePage />,
+        path: "/projects/:slug",
+        element: <ProjectDetailPage />,
+      },
+
+      {
+        path: "/journal",
+        element: <JournalPage />,
+      },
+
+      {
+        path: "/journal/:slug",
+        element: <JournalArticlePage />,
       },
 
       {

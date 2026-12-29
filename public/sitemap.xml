@@ -11,6 +11,14 @@
   </url>
 
   <url>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/projects/wazuh-siem-monitoring</loc>
+  </url>
+
+  <url>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/projects/windows-event-log-lab</loc>
+  </url>
+
+  <url>
     <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/projects/easytrip</loc>
   </url>
 
@@ -23,7 +31,19 @@
   </url>
 
   <url>
-    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/resume</loc>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/journal</loc>
+  </url>
+
+  <url>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/journal/minisoc-lightweight-siem-fastapi-react</loc>
+  </url>
+
+  <url>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/journal/windows-event-log-remote-querying-ubuntu-winrm</loc>
+  </url>
+
+  <url>
+    <loc>https://biozidbhuiyantonoy-portfolio.vercel.app/journal/wazuh-siem-monitoring-windows-security-events</loc>
   </url>
 
   <url>

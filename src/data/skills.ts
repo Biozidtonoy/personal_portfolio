@@ -1,73 +1,71 @@
-export const skillGroups = [
+export type SkillProficiency = "hands-on" | "learning";
+
+export interface SkillItem {
+  name: string;
+  level: SkillProficiency;
+}
+
+export interface SkillGroup {
+  title: string;
+  summary: string;
+  skills: SkillItem[];
+}
+
+export const skillGroups: SkillGroup[] = [
   {
-    title: "Programming Languages",
+    title: "SOC & Security Operations",
+    summary: "Alert triage, security monitoring workflows, and incident investigation.",
     skills: [
-      "Python",
-      "Java",
-      "JavaScript",
-      "TypeScript",
+      { name: "SOC Operations", level: "hands-on" },
+      { name: "Security Monitoring", level: "hands-on" },
+      { name: "Security Incident Investigation", level: "hands-on" },
+      { name: "Alert Triage", level: "learning" },
     ],
   },
-
   {
-    title: "Frontend",
+    title: "SIEM & Log Management",
+    summary: "Centralized log collection, correlation, and event analysis.",
     skills: [
-      "HTML5",
-      "CSS3",
-      "React 19",
-      "Tailwind CSS",
+      { name: "SIEM Monitoring", level: "hands-on" },
+      { name: "Wazuh", level: "hands-on" },
+      { name: "Log Collection & Analysis", level: "hands-on" },
+      { name: "Windows Event Log Analysis", level: "hands-on" },
     ],
   },
-
   {
-    title: "Backend",
+    title: "Endpoint Detection & Response",
+    summary: "Endpoint visibility, telemetry review, and host-level protection.",
     skills: [
-      "FastAPI",
-      "Node.js",
-      "REST APIs",
+      { name: "CrowdStrike EDR Monitoring", level: "hands-on" },
+      { name: "Endpoint Security", level: "hands-on" },
+      { name: "Host Telemetry Review", level: "learning" },
     ],
   },
-
   {
-    title: "Database",
+    title: "Threat Hunting & Analysis",
+    summary: "Adversary behavior mapping and hypothesis-driven investigation.",
     skills: [
-      "SQL",
-      "PostgreSQL",
-      "MySQL",
+      { name: "Threat Hunting", level: "learning" },
+      { name: "MITRE ATT&CK", level: "learning" },
+      { name: "Threat Analysis", level: "hands-on" },
     ],
   },
-
   {
-    title: "Cloud & Deployment",
+    title: "Windows & Active Directory",
+    summary: "Enterprise identity, Windows Server administration, and authentication logs.",
     skills: [
-      "AWS Lambda",
-      "Vercel",
-      "Render",
-      "Neon",
-      "Cloudinary",
-      "CI/CD",
+      { name: "Windows Server", level: "learning" },
+      { name: "Active Directory", level: "learning" },
+      { name: "Security Event IDs", level: "hands-on" },
     ],
   },
-
   {
-    title: "Tools",
+    title: "Linux & Networking",
+    summary: "Command-line operations, system logs, and network fundamentals.",
     skills: [
-      "Git",
-      "GitHub",
-      "Linux",
-      "Postman",
-      "Swagger",
-      "Docker",
-      "Cisco Packet Tracer",
-    ],
-  },
-
-  {
-    title: "Technical Skills",
-    skills: [
-      "Object-Oriented Programming (OOP)",
-      "Version Control",
-      "Networking",
+      { name: "Linux", level: "hands-on" },
+      { name: "Networking Fundamentals", level: "hands-on" },
+      { name: "Cisco Packet Tracer", level: "hands-on" },
     ],
   },
 ];

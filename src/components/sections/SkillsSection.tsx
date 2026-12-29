@@ -4,51 +4,63 @@ import { skillGroups } from "../../data/skills";
 
 export default function SkillsSection() {
   return (
-    <section id="skills" className="section section-muted">
+    <section id="expertise" className="section">
       <div className="container">
-
         <SectionHeading
-          eyebrow="TECH STACK"
-          title="Tools I work with."
-          description="Technologies and engineering skills I use to design, build, and ship software."
+          eyebrow="CYBERSECURITY EXPERTISE"
+          title="Defensive capabilities & technical stack."
+          description="Organized across SOC operations, SIEM monitoring, endpoint protection, and supporting infrastructure—distinguishing hands-on practice from active learning."
         />
 
-        <div className="skills-grid">
+        <div className="expertise-legend" aria-label="Skill proficiency legend">
+          <span className="legend-item">
+            <i className="legend-dot legend-dot-handson" />
+            Hands-On Experience
+          </span>
+          <span className="legend-item">
+            <i className="legend-dot legend-dot-learning" />
+            Active Learning
+          </span>
+        </div>
+
+        <div className="expertise-grid">
           {skillGroups.map((group, groupIndex) => (
-            <motion.div
-              className="skill-group"
+            <motion.article
+              className="expertise-card"
               key={group.title}
-              initial={{ opacity: 0, y: 30 }}
+              initial={{ opacity: 0, y: 22 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, amount: 0.2 }}
+              viewport={{ once: true, amount: 0.18 }}
               transition={{
-                duration: 0.6,
-                delay: groupIndex * 0.08,
+                duration: 0.45,
+                delay: groupIndex * 0.06,
                 ease: "easeOut",
               }}
             >
-              <h3>{group.title}</h3>
+              <div className="expertise-card-header">
+                <h3>{group.title}</h3>
+                <p>{group.summary}</p>
+              </div>
 
-              <div className="skill-list">
-                {group.skills.map((skill, skillIndex) => (
-                  <motion.span
-                    key={skill}
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    whileInView={{ opacity: 1, scale: 1 }}
-                    viewport={{ once: true }}
-                    transition={{
-                      duration: 0.3,
-                      delay: groupIndex * 0.08 + skillIndex * 0.04,
-                    }}
+              <div className="expertise-tags">
+                {group.skills.map((skill) => (
+                  <span
+                    key={skill.name}
+                    className={`skill-chip skill-chip-${skill.level}`}
+                    title={
+                      skill.level === "hands-on"
+                        ? "Hands-on experience"
+                        : "Currently learning"
+                    }
                   >
-                    {skill}
-                  </motion.span>
+                    <i className="skill-chip-dot" aria-hidden="true" />
+                    {skill.name}
+                  </span>
                 ))}
               </div>
-            </motion.div>
+            </motion.article>
           ))}
         </div>
-
       </div>
     </section>
   );
